@@ -112,3 +112,5 @@ Our `purple_dragon.json` might look like this:
   }
 }
 ```
+
+Now, it's time to go make our small resourcepack!
