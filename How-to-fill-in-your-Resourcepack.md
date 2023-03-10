@@ -26,5 +26,14 @@ Your texture file should be called `unique_name.png` and be placed within `textu
 
 ### Sounds
 
+Sounds must be placed in the `sounds` folder. Sounds should be in the `.ogg` file format and should be named `unique_name_sound_type.ogg`.
 
+The valid sound types are:
+`idle`, `walk`, `hurt`, `death`, `swim`, `splash`.
+
+After adding a new file, you **need** to delete your `sounds.json` file. The mod will take care of regenerating the next reload.
+
+## Reloading Assets
+
+You can reload assets after pressing F3 + T.
 
