@@ -96,7 +96,7 @@ Our `purple_dragon.json` might look like this:
 {
   "type" : "mountables2:custom_mountables",
   "unique_name" : "purple_dragon",
-  "display_name" : "Amethyst",
+  "display_name" : "Spyro",
   "hitbox" : [2.0, 1.5],
   "riding_position" : [0.0, -0.1, 0.0],
   "emissive_textures" : [],
