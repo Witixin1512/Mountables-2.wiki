@@ -88,3 +88,27 @@ Setting any field to false with remove it from the Companion Chip AI Screen.
 ```
 
 The `attributes` field is used to give the Mountable specific values of Vanilla and non Vanilla Attributes. You can tweak the max health, speed, or follow range of the Mountable here. Attributes must be namespaced, aka prefixed, with the modid they come from. Vanilla attributes can be found [here](https://minecraft.fandom.com/wiki/Attribute).
+
+### Hypothetical example
+
+Our `purple_dragon.json` might look like this:
+```json
+{
+  "type" : "mountables2:custom_mountables",
+  "unique_name" : "purple_dragon",
+  "display_name" : "Amethyst",
+  "hitbox" : [2.0, 1.5],
+  "riding_position" : [0.0, -0.1, 0.0],
+  "emissive_textures" : [],
+  "canSwim": false,
+  "canFly" : true,
+  "canWalk": true,
+  "attributes" : {
+      "minecraft:generic.movement_speed" : 0.5,
+      "minecraft:horse.jump_strength" : 0.2,
+      "minecraft:generic.max_health" : 200,
+      "minecraft:generic.flying_speed" : 0.7,
+      "minecraft:generic.follow_range" : 40
+  }
+}
+```
