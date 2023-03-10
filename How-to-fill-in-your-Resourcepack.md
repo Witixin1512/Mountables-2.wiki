@@ -33,6 +33,8 @@ The valid sound types are:
 
 After adding a new file, you **need** to delete your `sounds.json` file. The mod will take care of regenerating the next reload.
 
+Should you wish to read a little bit more into the things and the format expected of sounds you can do so [here](https://forge.gemwire.uk/wiki/Sounds)
+
 ## Reloading Assets
 
 You can reload assets after pressing F3 + T.
